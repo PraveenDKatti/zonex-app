@@ -1,3 +1,0 @@
-# zonex-app
-
-// mobile app
